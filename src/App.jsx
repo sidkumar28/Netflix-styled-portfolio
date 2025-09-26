@@ -1,8 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import ProfileSelector from './components/ProfileSelector';
-import Dashboard from './components/Dashboard';
-import './styles/global.css';
+import ProfileSelector from './components/ProfileSelector.jsx';
+import Dashboard from './components/Dashboard.jsx';
 
 function App() {
   return (
