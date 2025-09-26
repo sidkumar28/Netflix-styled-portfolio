@@ -1,0 +1,130 @@
+.profile-selector {
+  min-height: 100vh;
+  background-color: var(--netflix-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4%;
+}
+
+.profile-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 4%;
+  background: transparent;
+  z-index: 10;
+}
+
+.profile-content {
+  text-align: center;
+  max-width: 920px;
+  width: 100%;
+}
+
+.profile-title {
+  font-size: 3.5vw;
+  font-weight: 400;
+  margin-bottom: 2em;
+  color: var(--netflix-white);
+  letter-spacing: -0.02em;
+}
+
+.profiles-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2vw;
+  margin-bottom: 2em;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.3s ease;
+  max-width: 10vw;
+  min-width: 84px;
+}
+
+.profile-card:hover .profile-avatar {
+  border: 3px solid var(--netflix-white);
+}
+
+.profile-avatar {
+  width: 10vw;
+  height: 10vw;
+  min-width: 84px;
+  min-height: 84px;
+  max-width: 200px;
+  max-height: 200px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 0 auto 0.5vw;
+  border: 3px solid transparent;
+  transition: border 0.3s ease;
+}
+
+.avatar-emoji {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-size: 1.3vw;
+  font-weight: 400;
+  color: var(--netflix-light-gray);
+  margin-top: 0.5em;
+  min-font-size: 13px;
+}
+
+.profile-desc {
+  display: none;
+}
+
+.manage-profiles {
+  margin-top: 2em;
+}
+
+.manage-profiles .btn-secondary {
+  background: transparent;
+  border: 1px solid var(--netflix-light-gray);
+  color: var(--netflix-light-gray);
+  padding: 0.5em 1.5em;
+  font-size: 1vw;
+  min-font-size: 13px;
+}
+
+.manage-profiles .btn-secondary:hover {
+  border-color: var(--netflix-white);
+  color: var(--netflix-white);
+}
+
+@media (max-width: 740px) {
+  .profile-title {
+    font-size: 26px;
+  }
+  
+  .profiles-grid {
+    gap: 20px;
+  }
+  
+  .profile-card {
+    max-width: none;
+  }
+  
+  .profile-avatar {
+    width: 96px;
+    height: 96px;
+  }
+  
+  .profile-name {
+    font-size: 16px;
+  }
+  
+  .manage-profiles .btn-secondary {
+    font-size: 16px;
+  }
+}
